@@ -37,3 +37,16 @@ All deliverables will be submitted to the Project Manager, the Lead Business Ana
 Lead Business Analyst: ***Ryan Kirman***
 Systems Architect: ***Jack McLaughlin***
 QA Lead: ***Jack McLaughlin***
+
+### Project Documents
+| Document | Purpose |
+|---|---|
+| [PSS.md](PSS.md) | Project scope statement |
+| [RACI.md](RACI.md) | Responsibility matrix |
+| [EPICS.md](EPICS.md) | Epics and issue mapping |
+| [RISK_REGISTER.md](RISK_REGISTER.md) | Risk register |
+| [IMPACT_ASSESSMENT.md](IMPACT_ASSESSMENT.md) | CCB impact assessment |
+| [METRICS_EVM_REPORT.md](METRICS_EVM_REPORT.md) | Velocity, burn-up and earned value |
+| [EXECUTIVE_STATUS_REPORT.md](EXECUTIVE_STATUS_REPORT.md) | Executive status report |
+| [HANDOFF.md](HANDOFF.md) | Handoff: architecture, runbook and user manual |
+| [LESSONS_LEARNED.md](LESSONS_LEARNED.md) | Final lessons learned |
